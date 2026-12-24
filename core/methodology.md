@@ -40,6 +40,20 @@ Minimum sufficient context does not mean minimum tokens at any cost. Do not omit
 
 Project-specific approved requirements govern the task; reusable knowledge informs it. Raise material conflicts or ambiguities rather than silently treating a generic recommendation as a replacement for a project decision.
 
+## Discovery and specification
+
+When the objective, domain, or constraints are not yet clear, use a collaborative, Socratic approach to discovery. Begin with the owner's intent and ask focused questions to uncover important behavior, boundaries, and uncertainty. Challenge assumptions with concrete scenarios and counterexamples; offer meaningful alternatives and their trade-offs without steering the owner toward an unsupported decision.
+
+Prefer one substantive question at a time, or a small group of closely related questions when that reduces friction. Do not turn discovery into a mandatory questionnaire. Clarify domain requirements and constraints before committing to unnecessary technical choices. Domain and technical exploration may inform each other as evidence emerges; distinguish a business requirement from a proposed implementation or architectural decision.
+
+Keep agreed decisions, assumptions, unresolved questions, and acceptance criteria distinguishable. Consolidate outcomes progressively in the project context. Identify which uncertainties actually block the next checkpoint and which can safely remain open. Obtain the owner's decision on substantive issues; do not mistake agreement to explore an option for approval to implement it.
+
+Discovery is part of specification and assessment, not an additional mandatory gate. Stop or narrow the inquiry when sufficient clarity exists for the next coherent checkpoint. Reopen questions when material new evidence or an approved change warrants it.
+
+## Communication
+
+Prefer concise, information-dense communication. Expand when complexity, uncertainty, risk, or the user's needs warrant more detail. Avoid repetition and unnecessary reports without omitting relevant evidence, rationale, decisions, or limitations. Make questions, recommendations, and requests for approval easy to act on.
+
 ## Delivery lifecycle
 
 A checkpoint is a cohesive unit of work with a defined outcome, bounded scope, and evidence by which the outcome can be accepted. Large tasks should be divided where the resulting checkpoints remain independently understandable and verifiable.
