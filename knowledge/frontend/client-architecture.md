@@ -14,7 +14,7 @@ Keep visual interpolation and animation separate from authoritative decisions. R
 
 ## Client and server authority
 
-Follow the actual application contract. When the server is authoritative, the client displays disclosed state and requests operations; tentative local predictions or previews are not committed results. Do not duplicate business policy in the UI as an alternative authority. Local validation can improve feedback, but authoritative validation remains necessary.
+Follow the actual application contract; see [API design](../backend/api-design.md) for shared provider and consumer obligations. When the server is authoritative, the client displays disclosed state and requests operations; tentative local predictions or previews are not committed results. Do not duplicate business policy in the UI as an alternative authority. Local validation can improve feedback, but authoritative validation remains necessary.
 
 Handle ordinary domain refusal separately from transport and infrastructure failures where the contract permits. Preserve request identity and retry semantics. Prevent stale asynchronous responses from replacing newer state or leaving invalid action feedback visible. Revalidate or invalidate previews when the contract requires it.
 

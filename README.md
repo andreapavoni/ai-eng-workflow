@@ -20,16 +20,16 @@ If you have a project idea or want to apply the workflow to existing work, use t
 
 Tool-specific adapters may connect these layers to particular platforms. Neither the core nor the knowledge library should depend on those adapters.
 
-The initial knowledge library is available below. Tool-specific adapters will be introduced separately when needed.
+The knowledge library is available below. Tool-specific adapters will be introduced separately when needed.
 
 ## Knowledge library
 
-- [Modular and hexagonal architecture](knowledge/architecture/modular-design.md)
-- [Domain modeling](knowledge/domain/domain-modeling.md)
-- [Event Sourcing](knowledge/architecture/event-sourcing.md)
-- [Behavior-driven testing](knowledge/testing/behavior-driven-testing.md)
-- [Rust engineering and code quality](knowledge/rust/code-quality.md)
-- [Frontend client architecture](knowledge/frontend/client-architecture.md)
+- Architecture: [modular and hexagonal design](knowledge/architecture/modular-design.md), [CQRS](knowledge/architecture/cqrs.md), [Event Sourcing](knowledge/architecture/event-sourcing.md)
+- Backend: [transactional consistency](knowledge/backend/transactional-consistency.md), [API design](knowledge/backend/api-design.md)
+- Domain: [domain modeling](knowledge/domain/domain-modeling.md), [temporal modeling](knowledge/domain/temporal-modeling.md)
+- Frontend: [client architecture](knowledge/frontend/client-architecture.md)
+- Rust: [engineering and code quality](knowledge/rust/code-quality.md)
+- Testing: [behavior-driven testing](knowledge/testing/behavior-driven-testing.md), [simulation and forecasting](knowledge/testing/simulation.md)
 
 These units provide engineering guidance, not universal requirements. Select the applicable units and evaluate their assumptions against project context. Their cross-project portability remains subject to further validation.
 
