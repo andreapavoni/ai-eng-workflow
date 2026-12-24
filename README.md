@@ -6,6 +6,12 @@ The aim is to deliver verifiable software changes with less avoidable context gr
 
 This is not an autonomous development system, a multi-agent framework, or a monolithic orchestrator. It favors simple, specialized, composable tools and adapts the amount of process to the work.
 
+This repository is developed first for the maintainer's own engineering practice. Wider applicability will be evaluated through actual use rather than assumed in advance.
+
+## Start here
+
+If you have a project idea or want to apply the workflow to existing work, use the [getting started guide and bootstrap prompt](GETTING_STARTED.md).
+
 ## Organization
 
 - **Core methodology:** how work is specified, assessed, approved, implemented, verified, delivered, and measured. Start with [the methodology](core/methodology.md).
@@ -33,6 +39,7 @@ These units provide engineering guidance, not universal requirements. Select the
 | --- | --- |
 | OPT-05.1 | Methodological foundation |
 | OPT-05.2 | Selective extraction and generalization of existing engineering knowledge |
+| OPT-05.2.1 | Project bootstrap and specification discovery |
 | OPT-05.3 | Knowledge library consolidation |
 | OPT-05.4 | Adapters, templates, and diagnostic tools |
 | OPT-05.5 | Validation on a second real project |

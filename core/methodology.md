@@ -40,6 +40,29 @@ Minimum sufficient context does not mean minimum tokens at any cost. Do not omit
 
 Project-specific approved requirements govern the task; reusable knowledge informs it. Raise material conflicts or ambiguities rather than silently treating a generic recommendation as a replacement for a project decision.
 
+### Session lifecycle
+
+Treat a session as a unit of working context and responsibility, not necessarily as the lifetime of a project. Coordination (roadmap, results, and measurement), product or interaction design, engineering, independent review, and exploratory work may benefit from distinct contexts. These responsibilities do not prescribe a separate session, agent, or model for each role. Choose separation in proportion to complexity, duration, and risk.
+
+- Continue an existing session while its objective remains coherent and its accumulated context is relevant. Keep assessment, implementation, and scoped corrections together when this avoids unnecessary reconstruction.
+- Start a fresh session when the objective, responsibility, or checkpoint changes materially, or when obsolete, contradictory, or excessive context outweighs its benefit. Retain concluded sessions as archives where practical instead of importing their full history.
+
+Use persistent project artifacts as the authoritative source of approved decisions. Transfer the objective, relevant baseline and references, decisions, constraints, evidence, open questions, and next step in a focused handoff. Do not copy entire conversation histories by default or impose fixed token or duration thresholds without supporting evidence.
+
+## Discovery and specification
+
+When the objective, domain, or constraints are not yet clear, use a collaborative, Socratic approach to discovery. Begin with the owner's intent and ask focused questions to uncover important behavior, boundaries, and uncertainty. Challenge assumptions with concrete scenarios and counterexamples; offer meaningful alternatives and their trade-offs without steering the owner toward an unsupported decision.
+
+Prefer one substantive question at a time, or a small group of closely related questions when that reduces friction. Do not turn discovery into a mandatory questionnaire. Clarify domain requirements and constraints before committing to unnecessary technical choices. Domain and technical exploration may inform each other as evidence emerges; distinguish a business requirement from a proposed implementation or architectural decision.
+
+Keep agreed decisions, assumptions, unresolved questions, and acceptance criteria distinguishable. Consolidate outcomes progressively in the project context. Identify which uncertainties actually block the next checkpoint and which can safely remain open. Obtain the owner's decision on substantive issues; do not mistake agreement to explore an option for approval to implement it.
+
+Discovery is part of specification and assessment, not an additional mandatory gate. Stop or narrow the inquiry when sufficient clarity exists for the next coherent checkpoint. Reopen questions when material new evidence or an approved change warrants it.
+
+## Communication
+
+Prefer concise, information-dense communication. Expand when complexity, uncertainty, risk, or the user's needs warrant more detail. Avoid repetition and unnecessary reports without omitting relevant evidence, rationale, decisions, or limitations. Make questions, recommendations, and requests for approval easy to act on.
+
 ## Delivery lifecycle
 
 A checkpoint is a cohesive unit of work with a defined outcome, bounded scope, and evidence by which the outcome can be accepted. Large tasks should be divided where the resulting checkpoints remain independently understandable and verifiable.
@@ -66,9 +89,19 @@ State the purpose, scope, expected output, and authority of any delegation. Prov
 
 The implementing agent remains responsible for integrating relevant findings. A reviewer evaluates the change against the approved contract and evidence; it does not silently redefine the intended behavior. Human approval is required for substantive changes revealed by a review.
 
+## Resource allocation
+
+Select models, reasoning effort, execution settings, and tools in proportion to task complexity, requirement ambiguity, architectural reasoning needs, risk, reversibility, and the consequences of error. Also consider cost, latency, and available capabilities.
+
+Lightweight configurations are reasonable starting points for routine coordination and simple analysis; intermediate capabilities for ordinary design, assessment, and implementation; and higher capabilities for genuinely complex, high-impact decisions or specialist reviews. These are starting points, not fixed role assignments. Use the least demanding configuration that can reliably perform the work, increase capability for a stated reason when necessary, and reassess after the difficult task is resolved.
+
+Prefer reliable deterministic tools such as code, queries, tests, and structured analysis when they solve the problem directly. Do not invoke a language model for work that such tools can handle more reliably and economically. Model names, reasoning settings, and platform-specific configurations are replaceable project choices, not methodological requirements.
+
 ## Verification and acceptance
 
 Choose verification methods according to the acceptance criteria and failure modes: automated tests, contract checks, static analysis, manual inspection, playtesting, or independent review as appropriate. A passing test run is evidence of what that run covered, not proof of overall correctness.
+
+For an independent review, use an evaluator other than the implementer with a context focused on the approved contract, scoped change, and pertinent evidence rather than the implementation conversation and its assumptions. The owner or a separate review session can provide independence; using a different model alone does not establish it. Reuse the reviewer's context for scoped re-review of corrections addressing its findings when useful, expanding verification only when the correction or its impact warrants it.
 
 Report:
 
@@ -85,6 +118,8 @@ Distinguish implementation completion, successful verification, acceptance, and 
 ## Empirical measurement
 
 Collect useful observations about resources consumed, correctness and rework, and operational friction. Use existing data wherever practical. Missing telemetry is a limitation, not a reason to block otherwise valid delivery or invent data.
+
+Optimize for reliable delivery with proportionate resource use, not the lowest token count. Consider correctness and scope conformance alongside resource consumption, latency, rework, verification findings, operational friction, and required human supervision. Do not omit necessary analysis, tests, or checks to save resources. Neither shorter sessions, more powerful models, nor greater delegation guarantee better outcomes.
 
 Prefer deterministic collection and conservative attribution when reliable logs are available. Record the measurement scope, units, source, relevant baseline or revision, and known limitations. Preserve distinctions such as cached and non-cached inputs, cumulative usage and peak usage, and implementation and review phases when the data supports them.
 
