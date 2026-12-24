@@ -12,6 +12,27 @@ Use AI Engineering Workflow as a reference while developing a project, not as a 
 
 Discovery may continue between checkpoints. You do not need to resolve the entire future architecture before producing useful software.
 
+## Plan sessions and capabilities
+
+Before the first implementation checkpoint, agree on a simple initial working arrangement using the [session lifecycle](core/methodology.md#session-lifecycle) and [resource allocation](core/methodology.md#resource-allocation) guidance. For a small project, one conversation and one implementing agent may suffice, with the owner reviewing the result. A longer or riskier project may benefit from distinct coordination, design, engineering, review, and exploration contexts.
+
+Decide which responsibilities actually warrant separate sessions, where approved decisions and handoff evidence will live, and which capabilities and deterministic tools are available. Choose initial model configurations appropriate to the work and define when fresh context, independent review, or escalation is useful. Treat this arrangement as a provisional choice; revisit it when evidence shows that quality, resource use, latency, rework, or friction can be improved.
+
+### Illustrative working profile
+
+The following is the maintainer's reported working configuration as of December 2026. It is an example of current practice, not a normative rule, comparative benchmark, or claim that these models are optimal. Model names, reasoning modes, and platform settings may change; substitute available capabilities as appropriate.
+
+| Responsibility | Example configuration |
+| --- | --- |
+| Coordination, interpretation of results, and routine tasks | ChatGPT, GPT-6.2 Sol Instant |
+| Product and interaction design, specifications, and methodological discussion | ChatGPT, GPT-6.2 Sol Medium |
+| Assessment and implementation of coherent checkpoints | Codex, GPT-6.2 Sol Medium, Standard speed; one implementing agent by default |
+| Independent review of high-risk contracts or changes | ChatGPT, GPT-6.2 Sol High |
+| Collection and analysis of usage metrics | Local deterministic scripts |
+| Substantive decisions, playtesting, and acceptance | Human owner; also handles push, CI monitoring, and merge when convenient |
+
+Select or adjust this profile according to the actual project and tools. Do not allocate a separate session to every row by default.
+
 ## Bootstrap prompt
 
 Copy and adapt the following prompt. Supply the reference repository location and optionally an existing project location. Leave questions about the product or technology open if you have not decided them.
@@ -40,6 +61,12 @@ Consolidate approved decisions in the project's own documentation rather than
 relying on conversation history. Propose a minimal documentation structure,
 but do not create or change files without the appropriate authorization.
 
+Propose a proportionate working arrangement: responsibilities that benefit
+from dedicated sessions, when to reuse or replace session context, focused
+handoffs, initial model and reasoning allocation, independent review,
+available deterministic tools, and how to measure and improve the workflow.
+Do not impose a fixed session topology or escalate capacity without a reason.
+
 When there is enough clarity for the first useful checkpoint, propose its
 scope, acceptance criteria, and assessment plan. Discuss substantive
 decisions and obtain approval before implementing the affected work.
@@ -49,7 +76,7 @@ decisions and obtain approval before implementing the affected work.
 
 For an existing project, provide its location, the immediate objective, and any relevant project records. Reuse its approved requirements, architecture and conventions. Inspect the current baseline before proposing changes; do not restart discovery or replace existing decisions unless new evidence warrants it.
 
-An optional concise handoff can identify the current checkpoint, approved decisions, relevant paths, previous verification, and outstanding blockers. Persist information that will matter in later sessions in the project itself.
+Reuse a relevant session or resume with a concise handoff following the [session lifecycle](core/methodology.md#session-lifecycle). Persist information that will matter in later sessions in the project itself.
 
 ## Keep the two repositories distinct
 
