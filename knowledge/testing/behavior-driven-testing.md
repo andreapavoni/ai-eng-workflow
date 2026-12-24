@@ -27,4 +27,6 @@ Choose coverage that matches the failure mode:
 - Acceptance tests for agreed user-visible or domain outcomes.
 - Manual verification when perceptual quality, interaction, or environmental conditions are not adequately covered by deterministic assertions.
 
+For scenarios involving interacting rules, hypothetical futures, or repeated execution, consider [simulation and forecasting](simulation.md) as complementary evidence.
+
 Preserve meaningful regression coverage instead of optimizing for arbitrary test counts. Reuse trusted evidence where the relevant baseline has not changed; rerun when changed dependencies, risk, or missing evidence warrant it. A passing test run establishes only the behaviors actually exercised.

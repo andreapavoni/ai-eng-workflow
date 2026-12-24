@@ -24,4 +24,4 @@ Define how historical records remain interpretable as code and schemas evolve. S
 
 Verify representative live decisions against their recorded effects and reconstructed state. Exercise no-effect outcomes, refusal, conflicting versions, retries, partial failures, and interrupted reconstruction as relevant. Check that replay is free of new effects, and that projection behavior matches its declared consistency model.
 
-The benefits of Event Sourcing must outweigh operational costs such as schema evolution, history management, debugging, and projection recovery. It does not imply CQRS, a generic command bus, a universal aggregate interface, or a particular storage technology.
+The benefits of Event Sourcing must outweigh operational costs such as schema evolution, history management, debugging, and projection recovery. See [transactional consistency](../backend/transactional-consistency.md) for write guarantees and [CQRS](cqrs.md) for independent read/write model decisions. Event Sourcing does not imply CQRS, a generic command bus, a universal aggregate interface, or a particular storage technology.
