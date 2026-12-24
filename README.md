@@ -20,7 +20,7 @@ If you have a project idea or want to apply the workflow to existing work, use t
 
 Tool-specific adapters may connect these layers to particular platforms. Neither the core nor the knowledge library should depend on those adapters.
 
-The knowledge library is available below. Tool-specific adapters will be introduced separately when needed.
+The knowledge library is available below. The [Agent Skills adapter](adapters/agent-skills/README.md) provides a way to compose project-specific workflows using the existing knowledge. Other adapters will be introduced separately when needed.
 
 ## Knowledge library
 
@@ -42,6 +42,7 @@ These units provide engineering guidance, not universal requirements. Select the
 | OPT-05.2.1 | Project bootstrap and specification discovery |
 | OPT-05.3 | Knowledge library consolidation |
 | OPT-05.4 | Adapters, templates, and diagnostic tools |
+| OPT-05.4.1 | Agent Skills composition and integration |
 | OPT-05.5 | Validation on a second real project |
 
 The roadmap is provisional and may evolve in response to evidence. Generators, installers, sophisticated configuration, and autonomous orchestration are outside the current scope.

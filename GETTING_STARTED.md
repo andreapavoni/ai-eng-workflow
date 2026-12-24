@@ -33,6 +33,8 @@ The following is the maintainer's reported working configuration as of December 
 
 Select or adjust this profile according to the actual project and tools. Do not allocate a separate session to every row by default.
 
+When a recurring activity benefits from reusable operational instructions, use the [Agent Skills adapter](adapters/agent-skills/README.md) to propose a project-specific skill. No skill is required just to begin work.
+
 ## Bootstrap prompt
 
 Copy and adapt the following prompt. Supply the reference repository location and optionally an existing project location. Leave questions about the product or technology open if you have not decided them.
@@ -66,6 +68,8 @@ from dedicated sessions, when to reuse or replace session context, focused
 handoffs, initial model and reasoning allocation, independent review,
 available deterministic tools, and how to measure and improve the workflow.
 Do not impose a fixed session topology or escalate capacity without a reason.
+If a recurring task warrants a skill, propose its composition using
+adapters/agent-skills/README.md; do not create or install skills by default.
 
 When there is enough clarity for the first useful checkpoint, propose its
 scope, acceptance criteria, and assessment plan. Discuss substantive
