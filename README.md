@@ -1,1 +1,33 @@
-# ai-eng-workflow
+# AI Engineering Workflow
+
+A tool-independent methodology for effective, incremental, human-supervised software engineering with AI assistance.
+
+The aim is to deliver verifiable software changes with less avoidable context growth, computation, and operational friction, without sacrificing engineering quality.
+
+This is not an autonomous development system, a multi-agent framework, or a monolithic orchestrator. It favors simple, specialized, composable tools and adapts the amount of process to the work.
+
+## Organization
+
+- **Core methodology:** how work is specified, assessed, approved, implemented, verified, delivered, and measured. Start with [the methodology](core/methodology.md).
+- **Knowledge library:** reusable engineering expertise, selected according to the task. Its organization and evolution follow the [knowledge policy](core/knowledge-policy.md).
+- **Project context:** project-owned objectives, architecture, constraints, decisions, and selected knowledge. It is not part of the universal methodology.
+
+Tool-specific adapters may connect these layers to particular platforms. Neither the core nor the knowledge library should depend on those adapters.
+
+The knowledge library and adapters will be introduced incrementally; they are not implemented yet.
+
+## Roadmap
+
+| Checkpoint | Scope |
+| --- | --- |
+| OPT-05.1 | Methodological foundation |
+| OPT-05.2 | Selective extraction and generalization of existing engineering knowledge |
+| OPT-05.3 | Knowledge library consolidation |
+| OPT-05.4 | Adapters, templates, and diagnostic tools |
+| OPT-05.5 | Validation on a second real project |
+
+The roadmap is provisional and may evolve in response to evidence. Generators, installers, sophisticated configuration, and autonomous orchestration are outside the current scope.
+
+## Contributing
+
+This repository applies its own methodology. Work is organized into reviewable checkpoints, with substantive decisions approved by the maintainer. See [repository instructions](AGENTS.md).
