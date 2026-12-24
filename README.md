@@ -14,7 +14,18 @@ This is not an autonomous development system, a multi-agent framework, or a mono
 
 Tool-specific adapters may connect these layers to particular platforms. Neither the core nor the knowledge library should depend on those adapters.
 
-The knowledge library and adapters will be introduced incrementally; they are not implemented yet.
+The initial knowledge library is available below. Tool-specific adapters will be introduced separately when needed.
+
+## Knowledge library
+
+- [Modular and hexagonal architecture](knowledge/architecture/modular-design.md)
+- [Domain modeling](knowledge/domain/domain-modeling.md)
+- [Event Sourcing](knowledge/architecture/event-sourcing.md)
+- [Behavior-driven testing](knowledge/testing/behavior-driven-testing.md)
+- [Rust engineering and code quality](knowledge/rust/code-quality.md)
+- [Frontend client architecture](knowledge/frontend/client-architecture.md)
+
+These units provide engineering guidance, not universal requirements. Select the applicable units and evaluate their assumptions against project context. Their cross-project portability remains subject to further validation.
 
 ## Roadmap
 
