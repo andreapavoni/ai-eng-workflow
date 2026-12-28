@@ -65,6 +65,7 @@ This is the development roadmap for AI Engineering Workflow itself, not a checkl
 | OPT-05.3 | Knowledge library consolidation |
 | OPT-05.4 | Adapters, templates, and diagnostic tools |
 | OPT-05.4.1 | Agent Skills composition and integration |
+| OPT-05.4.2 | Workflow diagnostics and local measurement history |
 | OPT-05.5 | Validation on a second real project |
 
 The roadmap is provisional and may evolve in response to evidence. Generators, installers, sophisticated configuration, and autonomous orchestration are outside the current scope.
