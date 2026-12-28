@@ -27,6 +27,12 @@ If new evidence invalidates an approved assumption or reveals a conflict that re
 
 Record enduring decisions and material constraints in the project-owned artifacts used by subsequent work. A conversation may initiate a decision, but it should not be the only source of information needed to maintain or verify that decision.
 
+### Project coordination (Orchestrator)
+
+The owner may use a coordinating assistant, referred to here as the Orchestrator, to maintain the project overview, propose the next checkpoint, interpret delivery and review evidence, track outstanding decisions and checks, and recommend proportionate session, model, and reasoning choices. It prepares focused, ready-to-use prompts and handoffs for design, engineering, review, or exploration sessions when separating responsibilities adds value.
+
+This is a human-supervised collaboration role, not an autonomous orchestration system or a requirement to create a dedicated session. The coordinator can perform work directly when appropriate. Do not assume it can access other conversations, share their context, launch agents, or act on their behalf. The owner can relay prompts and results manually; any direct delegation or remote action must respect the authorization and tool boundaries already established. The owner retains substantive decision, acceptance, and integration authority. Project artifacts, not the coordinating conversation, remain the authoritative source of approved decisions.
+
 ## Context management
 
 Acquire context deliberately:
@@ -62,6 +68,8 @@ Discovery is part of specification and assessment, not an additional mandatory g
 ## Communication
 
 Prefer concise, information-dense communication. Expand when complexity, uncertainty, risk, or the user's needs warrant more detail. Avoid repetition and unnecessary reports without omitting relevant evidence, rationale, decisions, or limitations. Make questions, recommendations, and requests for approval easy to act on.
+
+Agree on the preferred conversation language and the engineering artifact language independently. Use the former for discussion, questions, and feedback; use the latter for specifications, technical documentation, decision records, skills, handoffs, and prompts intended for other engineering sessions. Preserve these preferences in handoffs. Respect existing project conventions and do not translate existing artifacts or change product-facing language merely to adopt this workflow.
 
 ## Delivery lifecycle
 

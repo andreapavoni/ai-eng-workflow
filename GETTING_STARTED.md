@@ -2,6 +2,19 @@
 
 Use AI Engineering Workflow as a reference while developing a project, not as a framework to install. This guide assumes that the assistant can read this repository through a local checkout, a repository URL, or another available file-access mechanism.
 
+## Provide access to the methodology
+
+Keep AI Engineering Workflow as a separately maintained reference repository. For local development, a single checkout alongside your projects is a convenient default, for example:
+
+```text
+workspace/
+├── ai-eng-workflow/
+└── projects/
+    └── my-project/
+```
+
+This layout is illustrative, not required. A session with repository access may instead use the GitHub URL. Give each participating session a locator it can actually read: a local checkout path, accessible repository URL, or other authorized reference. A local path that works in one environment need not work in another. Record the reference and revision in project-owned instructions or a handoff when useful; avoid hard-coding personal machine paths in shared project files. If access is missing, identify the unavailable material and request an accessible reference. Do not duplicate the library, add a submodule, or embed the methodology in every project by default.
+
 ## Start with an idea
 
 1. Open a conversation with an assistant that has access to the repository. Provide the bootstrap prompt below and describe the idea in your own words. An informal description is enough to start.
@@ -14,7 +27,7 @@ Discovery may continue between checkpoints. You do not need to resolve the entir
 
 ## Plan sessions and capabilities
 
-Before the first implementation checkpoint, agree on a simple initial working arrangement using the [session lifecycle](core/methodology.md#session-lifecycle) and [resource allocation](core/methodology.md#resource-allocation) guidance. For a small project, one conversation and one implementing agent may suffice, with the owner reviewing the result. A longer or riskier project may benefit from distinct coordination, design, engineering, review, and exploration contexts.
+By default, the bootstrap conversation acts as your coordinating assistant (Orchestrator) when coordination is needed. It can help with discovery directly, propose the next checkpoint, and prepare prompts for other sessions without assuming direct access to them. Before the first implementation checkpoint, agree on a simple initial working arrangement using the [session lifecycle](core/methodology.md#session-lifecycle) and [resource allocation](core/methodology.md#resource-allocation) guidance. For a small project, one conversation and one implementing agent may suffice, with the owner reviewing the result. A longer or riskier project may benefit from distinct coordination, design, engineering, review, and exploration contexts.
 
 Decide which responsibilities actually warrant separate sessions, where approved decisions and handoff evidence will live, and which capabilities and deterministic tools are available. Choose initial model configurations appropriate to the work and define when fresh context, independent review, or escalation is useful. Treat this arrangement as a provisional choice; revisit it when evidence shows that quality, resource use, latency, rework, or friction can be improved.
 
@@ -37,7 +50,7 @@ When a recurring activity benefits from reusable operational instructions, use t
 
 ## Bootstrap prompt
 
-Copy and adapt the following prompt. Supply the reference repository location and optionally an existing project location. Leave questions about the product or technology open if you have not decided them.
+Copy and adapt the following prompt for a new or existing project. Supply the methodology and project locators that are accessible to the assistant. Set independent language preferences; the example defaults reflect the maintainer's own workflow. Leave undecided product or technology questions open.
 
 ```text
 Help me develop a software project using AI Engineering Workflow.
@@ -45,17 +58,33 @@ Help me develop a software project using AI Engineering Workflow.
 Methodology repository: [local path or accessible repository URL]
 Existing project, if any: [path or URL]
 Initial idea or objective: [describe it in your own words]
+Conversation language: [Italian or your preferred language]
+Engineering artifact language: [English or your project convention]
 
 Read README.md and core/methodology.md from the methodology repository.
 Use core/knowledge-policy.md and the knowledge index to select relevant
 engineering guidance as needed. Do not load every knowledge unit.
 If a referenced artifact is unavailable, state the limitation.
 
-Start with a focused Socratic discovery of the idea, or assess the relevant
-existing project context if the project is already underway.
+Act as my human-supervised project coordinator (Orchestrator) by default.
+Help me maintain the roadmap, assess results, decide the next checkpoint,
+and prepare focused prompts for other sessions when justified. Do not
+assume access to those sessions or delegate automatically.
+
+For a new project, start with focused Socratic discovery. For an existing
+project, start with a read-only assessment of the relevant baseline,
+instructions, accepted decisions, current work, and outstanding checks.
+Preserve accepted behavior and project conventions; propose incremental adoption
+around the next useful checkpoint rather than restarting discovery.
 Ask meaningful questions, challenge assumptions, and explain genuine
 alternatives and trade-offs. Distinguish domain requirements from technical
 decisions. Do not assume a particular architecture or technology stack.
+
+Use the conversation language for our discussion and the engineering
+artifact language for specifications, technical documents, decision records,
+skills, handoffs, and prompts for other sessions. Carry both preferences
+into handoffs. Respect existing project conventions; do not translate
+existing artifacts or product-facing content without approval.
 
 Keep responses concise and information-dense unless more detail is needed.
 Distinguish verified facts, assumptions, recommendations, and my decisions.
@@ -78,7 +107,9 @@ decisions and obtain approval before implementing the affected work.
 
 ## Continue or resume existing work
 
-For an existing project, provide its location, the immediate objective, and any relevant project records. Reuse its approved requirements, architecture and conventions. Inspect the current baseline before proposing changes; do not restart discovery or replace existing decisions unless new evidence warrants it.
+Use the same bootstrap prompt for an existing project. Provide its location, immediate objective, and any relevant handoff. Inspect the current revision, relevant project instructions and skills, approved specifications and architecture, acceptance evidence, and outstanding work or risks. Avoid an exhaustive audit unless needed. If a conversation predates adoption of this workflow, establish continuity from the project records rather than assuming a fresh baseline.
+
+Propose where the existing workflow already fits and what minimal changes would help. Preserve approved requirements, conventions, and validated behavior. Raise contradictions or missing evidence; do not rewrite documentation, replace project-owned skills, refactor architecture, or restart discovery merely to conform to this repository. Adopt the methodology incrementally from the next useful checkpoint. No migration of existing files is required.
 
 Reuse a relevant session or resume with a concise handoff following the [session lifecycle](core/methodology.md#session-lifecycle). Persist information that will matter in later sessions in the project itself.
 
@@ -86,6 +117,6 @@ Reuse a relevant session or resume with a concise handoff following the [session
 
 The methodology repository supplies process guidance and reusable engineering knowledge. The consuming project owns its own specifications, decisions, code, tests, and operational instructions. [AGENTS.md](AGENTS.md) governs work on the methodology repository itself; it is not a ready-made instruction file for every consuming project.
 
-There is no need to copy the entire knowledge library or create a standard directory tree in the consuming project. Reference the methodology repository at a known revision when reproducibility matters and retrieve only what is needed. The project may adopt a different workflow where its approved constraints require it.
+Project-owned skills may reference the shared library or bundle selected authorized references when necessary for portability, as described in the [Agent Skills adapter](adapters/agent-skills/README.md). Retrieve only relevant knowledge. The project may adopt a different workflow where its approved constraints require it.
 
 For a new project, discovery and the initial project record are sufficient starting points. Add infrastructure, automation, and tool-specific integration only when justified by the work.
