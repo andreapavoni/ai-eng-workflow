@@ -22,6 +22,23 @@ An optimistic update is suitable when the contract and reconciliation behavior s
 
 Keep mocks, fixtures, and simulation-only controls separate from live integration paths. If the interface contract is insufficient for the intended interaction, raise the gap rather than silently redefining the protocol or inferring information the server has not provided.
 
+## UX continuity
+
+Treat owner-validated experience as a regression constraint alongside functional contracts. Preserve accepted interaction patterns and experiential qualities such as readability, orientation, discoverability, feedback, and continuity across views. This does not freeze implementation, layout, or visual styling: alternative designs are welcome when they preserve the relevant qualities or explicitly replace them with an approved alternative.
+
+Before a UX iteration, identify:
+
+- **Preserve:** accepted behavior and experiential qualities that should remain intact, using the relevant revision, acceptance criteria, playtest observations, or other evidence.
+- **Improve:** the specific problem or quality targeted by the iteration.
+- **Change:** material departures from the accepted experience, their rationale and trade-offs, to be approved before implementation.
+- **Verify:** how the new behavior and preservation of the accepted experience will be assessed.
+
+Keep this record proportionate; a small change may need only a few lines in the existing checkpoint record. Distinguish explicit owner validation from assumed preferences or merely existing behavior. If acceptance is ambiguous, clarify the relevant baseline instead of treating every existing detail as immutable or silently replacing it.
+
+Compare affected interactions with the accepted baseline under representative, comparable conditions. Combine deterministic regression tests for observable behavior with manual inspection or playtesting for experiential qualities that tests cannot establish. Report differences, including unintended deterioration outside the original target. Do not claim that usability or perceptual quality has been preserved solely because functional tests pass.
+
+When a material change to the experience is intentional, seek the owner's decision under the [core methodology](../../core/methodology.md#delivery-lifecycle) and record the new accepted baseline after acceptance. An unresolved regression should be corrected or explicitly dispositioned, not silently absorbed into the specification.
+
 ## Verification
 
 Test observable interactions and state transitions, deterministic transformations, and contract handling. Include relevant loading, failure, stale response, retry, and navigation cases. Check affected mock and real paths independently; a mock is not proof of correct integration.
