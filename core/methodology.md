@@ -77,6 +77,8 @@ A checkpoint is a cohesive unit of work with a defined outcome, bounded scope, a
 | Delivery | Present a reviewable change, its evidence, limitations, and outstanding decisions for explicit acceptance. |
 | Measurement | Capture useful resource, quality, and friction observations where available. |
 
+Preserve previously accepted functional behavior and validated experiential qualities outside the approved change scope. Identify the relevant accepted baseline during specification and assessment, including qualitative owner validation where applicable. Treat unintended deterioration as a regression even when new acceptance criteria are satisfied. If an intended change would materially alter an accepted property, explain the trade-off, obtain the owner's approval, and update the accepted baseline after verification and acceptance. Verify preservation in proportion to the affected behavior and risk.
+
 These activities may be combined for straightforward work or repeated as new evidence emerges. They need not be separate sessions or documents. An assessment is read-only unless investigative changes are specifically authorized.
 
 For a small documentation correction, an explicit request, a targeted inspection, a narrow edit, and a diff check may suffice. A change to a critical behavioral contract may require a separate assessment, explicit approval, regression tests, and an independent review before acceptance.
