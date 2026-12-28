@@ -13,6 +13,22 @@ Use the [Agent Skills standard](https://agentskills.io/specification) to turn se
 
 Do not create a skill for each language, framework, or role by default. A single skill can refer to several knowledge units while remaining focused on one workflow; an agent can use multiple relevant skills without delegating the work.
 
+## Available skills
+
+- [compose-project-skill](compose-project-skill/SKILL.md) — create or refine project-owned skills when repeated work justifies them.
+- [workflow-diagnostics](workflow-diagnostics/SKILL.md) — collect and interpret workflow evidence, optionally appending a private local measurement history. Use it on demand, around a checkpoint, or for an authorized periodic review. No installation, persistent agent or scheduler is required.
+
+To try workflow diagnostics, reference its `SKILL.md` and preserve its bundled `references/` when copying it into an approved skill location. For example:
+
+```text
+Use workflow-diagnostics from AI Engineering Workflow.
+Capture the current local Codex usage before my next checkpoint using
+ccusage if available. Use my authorized local measurement history at
+[accessible path], and report the scope and limitations.
+```
+
+After the checkpoint, request a second capture and comparison against the recorded baseline. For a read-only trial omit persistence; the agent reports instead. A periodic review is a separate invocation, not a schedule created by the skill.
+
 ## Compose a project skill
 
 Use [compose-project-skill](compose-project-skill/SKILL.md) when real work reveals a recurring activity that warrants a reusable skill, or an existing skill needs refinement. Start by providing the project location, the methodology location and revision if known, and a description of the task. For example:
