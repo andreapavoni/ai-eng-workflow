@@ -29,6 +29,10 @@ ccusage if available. Use my authorized local measurement history at
 
 After the checkpoint, request a second capture and comparison against the recorded baseline. For a read-only trial omit persistence; the agent reports instead. A periodic review is a separate invocation, not a schedule created by the skill.
 
+## Optional structural retrieval
+
+Use [indxr](../indxr.md) when targeted symbol or dependency navigation benefits from a structural index. It is an optional tool reference, not a skill or a dependency of workflow-diagnostics. Keep authoritative source reads and native search available; no automatic installation or configuration is required.
+
 ## Compose a project skill
 
 Use [compose-project-skill](compose-project-skill/SKILL.md) when real work reveals a recurring activity that warrants a reusable skill, or an existing skill needs refinement. Start by providing the project location, the methodology location and revision if known, and a description of the task. For example:
