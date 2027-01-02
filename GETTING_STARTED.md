@@ -40,7 +40,9 @@ Initial idea or objective: [describe it in your own words]
 Conversation language: [Italian or your preferred language]
 Engineering artifact language: [English or your project convention]
 
-Read README.md and core/methodology.md from the methodology repository.
+Read README.md, core/methodology.md, and the Adoption contract in
+GETTING_STARTED.md from the methodology repository. For existing work,
+use the read-only inventory and baseline guidance in that guide.
 Use core/knowledge-policy.md and the knowledge index to select relevant
 engineering guidance as needed. Do not load every knowledge unit.
 If a referenced artifact is unavailable, state the limitation.
@@ -84,6 +86,17 @@ scope, acceptance criteria, and assessment plan. Discuss substantive
 decisions and obtain approval before implementing the affected work.
 ```
 
+## Adoption contract
+
+Choose the starting condition: a new idea, an existing project without this workflow, or an existing project with comparable practices. All three use the same minimal read-only preflight, proposal, authorization and result. This is a decision aid, not a mandatory document or series of ceremonies.
+
+1. **Preflight:** establish the accessible methodology reference/revision, target and authorized scope. For an existing target, inspect the relevant baseline, effective instructions and existing artifacts as described below. An idea without a repository is a valid starting point.
+2. **Propose:** identify which existing artifacts satisfy the needed responsibilities, what is missing, any conflicts or uncertainty, and the next useful checkpoint. State proposed writes separately from assessment and discovery. Keep the plan small.
+3. **Authorize:** resolve material decisions, agree scope and acceptance criteria, and obtain approval for the affected writes or execution. An existing explicit authorization is sufficient within its scope. If authorization or access is missing, report the limitation and stop the affected work.
+4. **Report:** record actual changes (or no change), relevant verification and limitations, unresolved decisions and the next step. Do not equate adoption or documentation creation with approval of the first implementation.
+
+Use the [minimal project and checkpoint record](examples/onboarding.md) if useful. It covers purpose, immediate objective, constraints, open questions, methodology reference/revision and access, target authority, baseline, existing conventions, location of decisions and evidence, proposed checkpoint, acceptance criteria, verification and owner disposition. Reuse existing records or consolidate in a single living document; a conversation-only plan is enough before a project exists. No fixed directory, new skill, or file creation is required.
+
 ## Start with an idea
 
 1. Open a conversation with an assistant that has access to the repository. Provide the [bootstrap prompt](#bootstrap-prompt) above and describe the idea in your own words. An informal description is enough to start.
@@ -101,6 +114,27 @@ Use the same bootstrap prompt for an existing project. Provide its location, imm
 Propose where the existing workflow already fits and what minimal changes would help. Preserve approved requirements, conventions, and validated behavior. Raise contradictions or missing evidence; do not rewrite documentation, replace project-owned skills, refactor architecture, or restart discovery merely to conform to this repository. Adopt the methodology incrementally from the next useful checkpoint. No migration of existing files is required.
 
 Reuse a relevant session or resume with a concise handoff following the [session lifecycle](core/methodology.md#session-lifecycle). Persist information that will matter in later sessions in the project itself.
+
+### Read-only inventory and baseline
+
+Identify the accessible project root or repository/ref, worktree where applicable, current revision, relevant modified/untracked state and outstanding work. Do not infer a local clean worktree from a remote branch, or execute unreviewed scripts just because they exist. Record unavailable checks as unknown.
+
+Inspect the actual host's effective instruction chain, including applicable directory-scoped instructions, skills and relevant configuration. Identify the scope, provenance, authority and content status of relevant artifacts, including existing specifications, decisions, test and CI commands. Do not follow symlinks outside the authorized target. An artifact's existence does not establish approval or authority to act.
+
+Classify relevant baseline behavior as:
+
+- **Accepted:** supported by an applicable approval and evidence.
+- **Observed, not accepted:** present behavior without established acceptance.
+- **Disputed:** conflicting requirements, evidence or reported defects.
+- **Unknown:** behavior or guarantees not established.
+
+Record the revision, material working-state differences, environment, verification method/result and applicability of evidence. Do not canonize existing defects or infer consent to change unknown behavior. Distinguish pre-existing failures from regressions; characterize or compare relevant behavior before and after where needed. An unresolved critical guarantee blocks unconditional acceptance; resolve it or obtain an explicit revised scope or limitation from the authorized owner. Do not require exhaustive baseline testing.
+
+### Adopt without disrupting existing work
+
+For each relevant artifact select reuse, reference, propose an additive change, conflict pending owner decision, or intentionally leave untouched. Apply actual host instruction precedence and respect approved project conventions. If existing practices already satisfy the responsibilities, adopt them as-is: zero new files is a valid outcome.
+
+For conflicting skill names, nested instruction scopes, unresolved policy conflicts, dirty worktrees or ambiguous target roots, explain the impact and agree the disposition before affected writes. Do not automatically merge or replace instructions, register skills, migrate architecture, stash, revert, commit or overwrite existing work. Recheck the target before applying approved changes; if its state has changed materially, pause and reassess. A separately approved clean or dedicated working context may be preferable. Report what actually changed and what was preserved.
 
 ## Plan sessions and capabilities
 
