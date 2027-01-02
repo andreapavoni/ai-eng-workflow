@@ -91,6 +91,18 @@ These activities may be combined for straightforward work or repeated as new evi
 
 For a small documentation correction, an explicit request, a targeted inspection, a narrow edit, and a diff check may suffice. A change to a critical behavioral contract may require a separate assessment, explicit approval, regression tests, and an independent review before acceptance.
 
+### Optional prototype-first path
+
+When uncertainty concerns the desired behavior, interaction, visual result, or feasibility, an executable prototype may be a more useful discovery artifact than an exhaustive specification. Treat this as an optional, experimental composition of the delivery lifecycle, not a replacement for it or a general-purpose validated workflow.
+
+- **Explore within approved boundaries.** Agree on the objective, constraints, acceptance criteria for the experiment, permitted sources and environment, and risks before building. Keep speculative work isolated from accepted production behavior and data unless explicitly authorized.
+- **Validate the experience.** Let the owner evaluate the executable result against the intended outcomes. Record the accepted revision, relevant conditions, validated properties, and known limitations. Acceptance of an experience or demonstrated concept does not establish engineering correctness, security, maintainability, or production fitness.
+- **Preserve the accepted artifact.** When reuse is intended, preserve the runnable source, reproduction instructions, required dependencies, applicable checks and evidence in a reviewable project-owned revision. Record source provenance, permissions, reused material and adaptations. Distinguish demonstrated properties from illustrative approximations. Verify preservation against the accepted baseline without silently refactoring or improving it. An experimental pull request may preserve the prototype without authorizing its integration into production.
+- **Assess engineering fitness.** Evaluate relevant contracts, architecture, risks, integration constraints, and verification gaps against the intended use. Use an independent assessment or review when risk warrants it; focus on the preserved artifact rather than the exploration conversation. Recommend direct adoption, selective integration, targeted correction or retention as an experiment according to evidence. Do not assume a rewrite or further implementation is necessary.
+- **Proceed only as justified.** Obtain approval for substantive decisions and necessary implementation. Preserve owner-validated properties outside the approved change scope. Require proportionate engineering verification, explicit acceptance and authorized integration before treating the result as production-ready. Prototype preservation and engineering acceptance are distinct outcomes.
+
+Measure the whole path where evidence is available, including exploration, preservation, assessment, subsequent implementation, verification, resource use and owner effort. Avoid assuming that a change of tool or the absence of a particular coding agent reduces total cost. Evaluate applicability and refine the path through real use, particularly outside the kinds of experiments that motivated it.
+
 ## Delegation and escalation
 
 Start with one implementing agent. Consider specialist input or independent review when uncertainty, required expertise, cross-component impact, or the consequences of defects justify the additional cost.
