@@ -1,0 +1,16 @@
+{
+  "files": {
+    "added": [
+      "s6/late.txt"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "repositories": {
+    "added": [],
+    "changed": [
+      "s6"
+    ],
+    "removed": []
+  }
+}
