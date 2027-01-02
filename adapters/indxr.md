@@ -24,6 +24,12 @@ Use the smallest relevant root and supported filters; path filters may restrict 
 
 Inspect the original declarations, imports, callers and applicable project contracts before acting. A symbol filter may match substrings; confirm exact names and source locations. An omitted or empty graph edge means no relationship was detected, not that no relationship exists. Prefer direct text search for simple queries and fall back when results are missing, ambiguous or incomplete.
 
+## Index freshness during agent iterations
+
+When using indxr with an iterative coding agent (such as Codex or Claude Code), refresh the index at the start of each iteration before relying on structural results, and again after changes to relevant sources or the working baseline (including edits, renames, generated code, or branch/worktree changes). An iteration can contain several queries against an unchanged source state; do not rebuild gratuitously between those queries. Do not reuse stale results from the previous iteration or another agent's context.
+
+The cache-free one-shot commands above scan the current sources on each invocation and are the initial default. If using a retained index instead, explicitly regenerate or refresh it using the installed version's verified mechanism before the next iteration; verify that it reflects the actual target state. A watcher or successful query alone is not proof of freshness. If freshness is uncertain, use a cache-free query or targeted direct source reads before relying on the result.
+
 ## Evidence and limits
 
 - Renaming a TypeScript symbol and its call was reflected on the next cache-free invocation; substring matching also returned the renamed symbol for an old partial query.
