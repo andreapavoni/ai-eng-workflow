@@ -1,0 +1,2 @@
+All recorded manifests and diffs reproduced.
+Explicit preservation assertions passed (only expected additions, original entries unchanged; S2 HEAD unchanged and status only onboarding.md; S6 HEAD changed, clean; other repositories unchanged).

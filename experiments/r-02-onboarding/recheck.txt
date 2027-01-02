@@ -1,0 +1,6 @@
+S6 recheck after controlled fixture event
+01a1c5a68dabc47786fd103f56d6111ca033ffc4
+A	late.txt
+S2 recheck after explicit owner authorization of one record only
+efd47b16996d8cfb72b6b2d8307e3aa9a0666d71
+S2 baseline confirmed; writing only onboarding.md
