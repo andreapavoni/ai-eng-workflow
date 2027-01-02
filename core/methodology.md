@@ -48,12 +48,19 @@ Project-specific approved requirements govern the task; reusable knowledge infor
 
 ### Session lifecycle
 
-Treat a session as a unit of working context and responsibility, not necessarily as the lifetime of a project. Coordination (roadmap, results, and measurement), product or interaction design, engineering, independent review, and exploratory work may benefit from distinct contexts. These responsibilities do not prescribe a separate session, agent, or model for each role. Choose separation in proportion to complexity, duration, and risk.
+Treat a session as a replaceable unit of working context and responsibility, not as the lifetime of a project or responsibility. Coordination, product or interaction design, engineering, and creative direction may be ongoing responsibilities served by successive sessions. Bounded execution, such as a checkpoint, experiment, executable prototype, or independent review, may benefit from a dedicated context with a defined outcome and stopping condition. These are complementary working arrangements, not fixed session types or a requirement for a separate session, agent, or model for every responsibility.
 
-- Continue an existing session while its objective remains coherent and its accumulated context is relevant. Keep assessment, implementation, and scoped corrections together when this avoids unnecessary reconstruction.
-- Start a fresh session when the objective, responsibility, or checkpoint changes materially, or when obsolete, contradictory, or excessive context outweighs its benefit. Retain concluded sessions as archives where practical instead of importing their full history.
+Choose session boundaries in proportion to complexity, uncertainty, duration, and risk:
 
-Use persistent project artifacts as the authoritative source of approved decisions. Transfer the objective, relevant baseline and references, decisions, constraints, evidence, open questions, and next step in a focused handoff. Do not copy entire conversation histories by default or impose fixed token or duration thresholds without supporting evidence.
+- **Continue** while the objective remains coherent and prior context is relevant. Keep assessment, implementation, and scoped corrections together when this avoids unnecessary reconstruction. Similarly, reuse an independent reviewer's context for scoped re-review of its findings when useful.
+- **Isolate** work when a distinct objective, materially different constraints, or the need for independent judgment makes separation valuable. For bounded work, provide the approved assignment, relevant source revisions, scope, acceptance criteria, and stopping condition. Do not isolate every checkpoint by default.
+- **Replace** a session when stale assumptions, conflicting context, recurring retrieval difficulties, or disproportionate context accumulation outweigh continuity benefits. Ongoing responsibilities can resume in a fresh session; no conversation needs to remain open indefinitely. Retain concluded sessions as archives where practical.
+
+Compaction and context retrieval behavior vary across tools and environments. Do not assume that summarized or retrieved context preserves every relevant decision or that a fresh session inherits prior access, execution state, or uncommitted changes. Check material decisions and evidence against authoritative artifacts when uncertain, and confirm the receiving session can access the required revisions, instructions, dependencies, and authorized environment.
+
+Persist decisions, constraints, validated behavior, material verification evidence, and outstanding questions in project-owned artifacts. Transfer only the objective, relevant baseline and references, applicable decisions, constraints, evidence, open questions, and next step in a focused handoff. Preserve transient exploration history only when useful; do not copy entire conversation histories by default.
+
+Balance isolation against reconstruction effort, lost continuity, additional handoffs, and owner supervision. Context accumulation and retrieval difficulties are reasons to reassess session boundaries, not proof that shorter sessions are cheaper or more reliable. Evaluate outcomes empirically, including quality, resource use, rework, and friction. Do not impose fixed token or duration thresholds, mandatory session counts, or automated orchestration without supporting evidence.
 
 ## Discovery and specification
 
